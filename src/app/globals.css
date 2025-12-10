@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 210 40% 98%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 210 40% 98%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 222.2 84% 4.9%;
+    --radius: 0.5rem;
+    --chart-1: 142.1 76.2% 42.2%;
+    --chart-2: 210 70% 50%;
+    --chart-3: 340 82% 52%;
+
+    --sidebar-background: 45 90% 50%;
+    --sidebar-foreground: 0 0% 9%;
+  }
+
+  .dark {
+    --background: 0 0% 0%;
+    --foreground: 45 90% 50%;
+    --card: 0 0% 0%;
+    --card-foreground: 45 90% 50%;
+    --popover: 0 0% 0%;
+    --popover-foreground: 45 90% 50%;
+    --primary: 0 0% 0%;
+    --primary-foreground: 45 90% 50%;
+    --secondary: 240 4% 16%;
+    --secondary-foreground: 45 90% 50%;
+    --muted: 240 4% 16%;
+    --muted-foreground: 45 90% 50%;
+    --accent: 45 90% 50%;
+    --accent-foreground: 0 0% 9%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 4% 16%;
+    --input: 240 4% 16%;
+    --ring: 45 90% 50%;
+    --radius: 0.5rem;
+    --chart-1: 142.1 76.2% 42.2%;
+    --chart-2: 210 70% 50%;
+    --chart-3: 340 82% 52%;
+
+    --sidebar-background: 45 90% 50%;
+    --sidebar-foreground: 0 0% 9%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: #1a1a1a; 
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: #555;
+    border-radius: 4px;
+    border: 2px solid #1a1a1a;
+  }
+  .custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: #555 #1a1a1a;
+    scroll-behavior: smooth;
+  }
+}
